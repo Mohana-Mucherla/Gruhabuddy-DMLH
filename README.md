@@ -2,7 +2,7 @@
 
 ## Project info
 
-**URL**:https://l1nq.com/gruha-buddy
+**URL**:https://happy-magic-link.lovable.app
 
 ##Project Structure
 project-root/
@@ -51,19 +51,19 @@ project-root/
 You can fully edit and maintain this project without  by working directly with GitHub or a local development environment. The project follows a standard Vite + React + TypeScript workflow.
 
 
-Simply visit the [Interior Project](https://l1nq.com/gruha-buddy) and start prompting.
+Simply visit the [Interior Project](https://happy-magic-link.lovable.app)and start prompting.
 
 Changes made via Lovable will be committed automatically to this repo.
 
 **Use your preferred IDE**
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected.
 
 The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
 Follow these steps:
 
-```sh
+'''sh
 # Step 1: Clone the repository using the project's Git URL.
 git clone <YOUR_GIT_URL>
 
@@ -106,7 +106,7 @@ This project is built with:
 The project is already deployed and accessible here:
 
 Production URL:
-https://l1nq.com/gruha-buddy
+https://happy-magic-link.lovable.app
 
 You can redeploy anytime by building and publishing the project through your preferred hosting workflow.
 
