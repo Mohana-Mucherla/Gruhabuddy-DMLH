@@ -1,16 +1,57 @@
-# Welcome to your Lovable project
+# Welcome to your GruhaBuddy project
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+**URL**:https://l1nq.com/gruha-buddy
+
+##Project Structure
+project-root/
+│
+├── public/
+│   └── favicon.ico          # Static assets accessible directly by the browser
+│
+├── src/
+│   ├── assets/              # Images, icons, fonts, and other static resources
+│   │
+│   ├── components/          # Reusable UI components
+│   │   ├── ui/              # shadcn/ui-based components
+│   │   └── common/          # Shared components used across pages
+│   │
+│   ├── pages/               # Page-level components (route-based views)
+│   │
+│   ├── hooks/               # Custom React hooks
+│   │
+│   ├── lib/                 # Utility functions and helper modules
+│   │
+│   ├── styles/              # Global styles and Tailwind CSS files
+│   │
+│   ├── App.tsx              # Root React component
+│   ├── main.tsx             # Application entry point
+│   └── index.css            # Global CSS (Tailwind directives)
+│
+├── index.html               # Main HTML template
+│
+├── package.json             # Project metadata, dependencies, and scripts
+├── package-lock.json        # Dependency lock file
+│
+├── tailwind.config.ts       # Tailwind CSS configuration
+├── postcss.config.js        # PostCSS configuration
+│
+├── tsconfig.json            # TypeScript compiler configuration
+├── tsconfig.node.json       # TypeScript config for tooling
+│
+├── vite.config.ts           # Vite configuration
+│
+├── .gitignore               # Files and folders ignored by Git
+│
+└── README.md                # Project documentation
+
 
 ## How can I edit this code?
+You can fully edit and maintain this project without  by working directly with GitHub or a local development environment. The project follows a standard Vite + React + TypeScript workflow.
 
-There are several ways of editing your application.
 
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Simply visit the [Interior Project](https://l1nq.com/gruha-buddy) and start prompting.
 
 Changes made via Lovable will be committed automatically to this repo.
 
@@ -62,12 +103,10 @@ This project is built with:
 
 ## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+The project is already deployed and accessible here:
 
-## Can I connect a custom domain to my Lovable project?
+Production URL:
+https://l1nq.com/gruha-buddy
 
-Yes, you can!
+You can redeploy anytime by building and publishing the project through your preferred hosting workflow.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
