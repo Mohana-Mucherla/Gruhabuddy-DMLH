@@ -1,9 +1,6 @@
 # Welcome to your GruhaBuddy project
 
 ## Project info
-
-**URL**:https://happy-magic-link.lovable.app
-
 ##Project Structure
 project-root/
 │
@@ -50,11 +47,6 @@ project-root/
 ## How can I edit this code?
 You can fully edit and maintain this project without  by working directly with GitHub or a local development environment. The project follows a standard Vite + React + TypeScript workflow.
 
-
-Simply visit the [Interior Project](https://happy-magic-link.lovable.app)and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
 **Use your preferred IDE**
 
 If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected.
@@ -100,13 +92,3 @@ This project is built with:
 - React
 - shadcn-ui
 - Tailwind CSS
-
-## How can I deploy this project?
-
-The project is already deployed and accessible here:
-
-Production URL:
-https://happy-magic-link.lovable.app
-
-You can redeploy anytime by building and publishing the project through your preferred hosting workflow.
-
